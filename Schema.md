@@ -3,7 +3,7 @@
 
 | **column** **name** | **data** **type**  | **details** |
 | ------------- |:-------------:| -----:|
-| `id`     | integer | , primary key|
+| `id`     | integer |primary key|
 | `username`     | string | unique: true, required: true|
 | `email`     | string | unique: true, required: true |
 | `password`     | string      | required: true |
