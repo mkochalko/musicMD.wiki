@@ -19,9 +19,10 @@
 | `id`     | integer | primary key|
 | `venue`     | string | required: true|
 | `artist`     | string | required: true |
-| `song_ids`     | string      | default: [] |
-| `created_at`     | datetime | required: true|
-| `updated_at`     | datetime |  required: true|
+| `address`     | string | required: true |
+| `song_ids`     | string   | default: [] |
+| `date`     | datetime | required: true|
+
 
 
 ## `library`
