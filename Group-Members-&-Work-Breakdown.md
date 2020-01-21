@@ -1,8 +1,8 @@
 ## Group Members
-### Backend Lead - Jon Lai (Backend Team)
-### Flex - Kit Patel (Backend Team)
-### Frontend Lead - Barrett Helzel (Frontend Team)
-### Team Lead - Matt Kochalko (Frontend Team)
+#### Backend Lead - Jon Lai (Backend Team)
+#### Flex - Kit Patel (Backend Team)
+#### Frontend Lead - Barrett Helzel (Frontend Team)
+#### Team Lead - Matt Kochalko (Frontend Team)
 
 ## Work Breakdown
 ### (1/17 - 1/21) 
