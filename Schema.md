@@ -7,7 +7,6 @@
 | `username`     | string | unique: true, required: true|
 | `email`     | string | unique: true, required: true |
 | `password`     | string      | required: true |
-| `event_id`     | integer | default: []|
 | `created_at`     | datetime | required: true|
 | `updated_at`     | datetime |  required: true|
 
