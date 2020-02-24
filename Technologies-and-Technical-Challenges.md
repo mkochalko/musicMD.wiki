@@ -3,8 +3,7 @@
 #### MERN Stack
 This project is build using the MERN stack(MongoDB, Express.js, React and Node.js). MERN stack allows us to use mainly JavaScript to create a well designed interactive website with great UX/UI. 
 
-### Google login
-* Implementing the google login API with our current login information for a quick and easy login process.
+
 ### Multiple API Implementation
 * #### Google Maps API
   * Display search results on the page for events in a specific location with markers on each event
